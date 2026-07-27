@@ -2,9 +2,9 @@ const { createClient } = require('bedrock-protocol');
 const Groq = require('groq-sdk');
 
 const CONFIG = {
-  host: 'SUNUCU_IP_ADRESIN.aternos.me', // Aternos IP adresin
-  port: 19132,
-  username: 'Steve',
+  host: 'STEVEBOT.aternos.me', // Aternos IP adresin
+  port: 34128,
+  username: 'RECLMAN',
   offline: true
 };
 
