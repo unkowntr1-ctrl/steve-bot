@@ -1,0 +1,13 @@
+{
+  "name": "steve-bot",
+  "version": "1.0.0",
+  "description": "Otonom Minecraft Bedrock Steve AI Botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.28.0",
+    "groq-sdk": "^0.3.0"
+  }
+}
